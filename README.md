@@ -2,6 +2,8 @@
 
 Bu proje, hava ve takvim koşullarını kullanarak saatlik bisiklet kiralama sayısını (`cnt`) tahmin eder. Rassal Orman Regresyonu ile UCI Bike Sharing veri seti kullanılmıştır.
 
+Site : https://bisiklet-kiralama-talebi-appkwqrneqh5ttirzcuzvmd.streamlit.app/
+
 ## Veri seti
 
 - **Kaynak:** [UCI Machine Learning Repository — Bike Sharing Dataset](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset)
